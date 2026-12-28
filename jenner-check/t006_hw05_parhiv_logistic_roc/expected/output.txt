@@ -1,0 +1,205 @@
+                                                   The Jenner System               06:50 Monday, December 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              hookey    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                                   0          36       60.00            36        60.00
+                                   1          24       40.00            60       100.00
+
+                                                   The Jenner System               06:50 Monday, December 28, 2026     2
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information             
+
+                                      Data Set                   WORK.PARHIV     
+                                      Response Variable          hookey          
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+
+                                           Number of Observations Read     60
+                                           Number of Observations Used     60
+
+
+                                                    Response Profile     
+
+                                               Ordered              Total
+                                                 Value  hookey  Frequency
+
+                                                     1       0         36
+                                                     2       1         24
+
+                                            Probability modeled is hookey=0.
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           82.761      85.505
+                                            SC            84.856      93.882
+                                            -2 Log L      80.761      77.505
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio      3.2567      3      0.3537
+                                    Score                 3.1653      3      0.3668
+                                    Wald                  3.0372      3      0.3859
+
+
+                                        Analysis of Maximum Likelihood Estimates          
+
+                                                          Standard        Wald            
+                              Parameter     DF  Estimate     Error  Chi-Square  Pr > ChiSq
+                              ---------  -----  --------  --------  ----------  ----------
+                              Intercept      1    3.2389    4.3060      0.5658      0.4519
+                              age            1   -0.1700    0.1536      1.2257      0.2682
+                              agemar         1   -0.1752    0.1680      1.0868      0.2972
+                              agealc         1    0.1705    0.1714      0.9896      0.3198
+
+
+                                                 Odds Ratio Estimates        
+
+                                                     Point      95% Wald
+                                          Effect  Estimate  Confidence Limits
+                                          ------  --------  --------  -------
+                                          age        0.844     0.624    1.140
+                                          agemar     0.839     0.604    1.167
+                                          agealc     1.186     0.848    1.659
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   63.8  Somers' D  0.275
+                             Percent Discordant   36.2  Gamma      0.275
+                             Percent Tied          0.0  Tau-a      0.134
+                             Pairs                 864  c          0.638
+
+                                Classification Table
+
+ Prob              Correct                Incorrect                  Percentages
+Level     Event   Non-Event    Event    Non-Event    Correct  Sensitivity  Specificity   Pos Pred   Neg Pred
+-----     -----   ---------    -----    ---------    -------  -----------  -----------  ---------  ---------
+0.340        36           0       24            0       60.0        100.0          0.0       60.0          .
+0.360        35           0       24            1       58.3         97.2          0.0       59.3        0.0
+0.380        33           0       24            3       55.0         91.7          0.0       57.9        0.0
+0.400        33           0       24            3       55.0         91.7          0.0       57.9        0.0
+0.420        32           1       23            4       55.0         88.9          4.2       58.2       20.0
+0.440        30           1       23            6       51.7         83.3          4.2       56.6       14.3
+0.460        29           1       23            7       50.0         80.6          4.2       55.8       12.5
+0.480        29           1       23            7       50.0         80.6          4.2       55.8       12.5
+0.500        27           3       21            9       50.0         75.0         12.5       56.3       25.0
+0.520        25           5       19           11       50.0         69.4         20.8       56.8       31.3
+0.540        25          10       14           11       58.3         69.4         41.7       64.1       47.6
+0.560        23          13       11           13       60.0         63.9         54.2       67.6       50.0
+0.580        19          13       11           17       53.3         52.8         54.2       63.3       43.3
+0.600        18          14       10           18       53.3         50.0         58.3       64.3       43.8
+0.620        17          14       10           19       51.7         47.2         58.3       63.0       42.4
+0.640        14          15        9           22       48.3         38.9         62.5       60.9       40.5
+0.660        12          16        8           24       46.7         33.3         66.7       60.0       40.0
+0.680         9          16        8           27       41.7         25.0         66.7       52.9       37.2
+0.700         8          17        7           28       41.7         22.2         70.8       53.3       37.8
+0.720         8          19        5           28       45.0         22.2         79.2       61.5       40.4
+0.740         4          20        4           32       40.0         11.1         83.3       50.0       38.5
+0.760         2          22        2           34       40.0          5.6         91.7       50.0       39.3
+0.780         2          23        1           34       41.7          5.6         95.8       66.7       40.4
+0.800         1          23        1           35       40.0          2.8         95.8       50.0       39.7
+0.820         0          23        1           36       38.3          0.0         95.8        0.0       39.0
+0.840         0          24        0           36       40.0          0.0        100.0          .       40.0
+
+
+                                                   The Jenner System               06:50 Monday, December 28, 2026     3
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information             
+
+                                      Data Set                   WORK.PARHIV     
+                                      Response Variable          hookey          
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+
+                                           Number of Observations Read     60
+                                           Number of Observations Used     60
+
+
+                                                    Response Profile     
+
+                                               Ordered              Total
+                                                 Value  hookey  Frequency
+
+                                                     1       1         24
+                                                     2       0         36
+
+                                            Probability modeled is hookey=1.
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC           82.761      85.505
+                                            SC            84.856      93.882
+                                            -2 Log L      80.761      77.505
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio      3.2567      3      0.3537
+                                    Score                 3.1653      3      0.3668
+                                    Wald                  3.0372      3      0.3859
+
+
+                                        Analysis of Maximum Likelihood Estimates          
+
+                                                          Standard        Wald            
+                              Parameter     DF  Estimate     Error  Chi-Square  Pr > ChiSq
+                              ---------  -----  --------  --------  ----------  ----------
+                              Intercept      1   -3.2389    4.3060      0.5658      0.4519
+                              age            1    0.1700    0.1536      1.2257      0.2682
+                              agemar         1    0.1752    0.1680      1.0868      0.2972
+                              agealc         1   -0.1705    0.1714      0.9896      0.3198
+
+
+                                                 Odds Ratio Estimates        
+
+                                                     Point      95% Wald
+                                          Effect  Estimate  Confidence Limits
+                                          ------  --------  --------  -------
+                                          age        1.185     0.877    1.602
+                                          agemar     1.191     0.857    1.656
+                                          agealc     0.843     0.603    1.180
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   63.8  Somers' D  0.275
+                             Percent Discordant   36.2  Gamma      0.275
+                             Percent Tied          0.0  Tau-a      0.134
+                             Pairs                 864  c          0.638
+

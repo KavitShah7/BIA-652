@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_final_p1_2_pca_regression",
+  "source_file": "Final_Exam/Problem_1_2.sas",
+  "notes": "Sample data replaced with a small mock datalines step in place of the local libname and PROC COPY; ODS PDF lines removed; analysis statements as written; only the standardize + PCA fragment is included. pca_data: 30 mock rows",
+  "source_blob_sha": "b78e396d52400fa294ad06d006904bc01b86074f",
+  "source_commit": "f647037459871c1e54a681ae196cfa12c958947c"
+}

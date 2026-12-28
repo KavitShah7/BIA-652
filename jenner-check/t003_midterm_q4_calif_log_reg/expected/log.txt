@@ -1,0 +1,94 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data calif;
+5            input population pct_over;
+6          datalines;
+37         ;
+38         run;
+
+NOTE: The data set WORK.CALIF has 30 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+39
+40         data calif_subset;
+41         	set calif;
+42         	Log_population=log(population);
+43         	Log_pct_over=log(pct_over);
+44         run;
+
+NOTE: There were 30 observations read from the data set WORK.CALIF.
+NOTE: The data set WORK.CALIF_SUBSET has 30 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+45         /****** Regression model for pct_over on population****/
+46         proc univariate data=calif_subset normal plot;
+47         	var pct_over population ;
+48         run;
+NOTE: There were 30 observations read from the data set WORK.CALIF_SUBSET.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.12 seconds
+      cpu time            0.12 seconds
+      
+
+49         proc reg data=calif_subset;
+50         	title "Regression of pct_over on population";
+51         	model pct_over=population / r;
+52         	output out=output_l h=lev cookd=Cookd dffits=dffit;
+53         run;
+54         /****** Regression model for pct_over on Log_population****/
+55         proc univariate data=calif_subset normal plot;
+NOTE: The data set WORK.OUTPUT_L has 30 observations and 7 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+56         	var pct_over Log_population ;
+57         run;
+NOTE: There were 30 observations read from the data set WORK.CALIF_SUBSET.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.11 seconds
+      
+
+58         proc reg data=calif_subset;
+59         	title "Regression of pct_over Log_population";
+60         	model pct_over=Log_population / r;
+61         	output out=output_l h=lev cookd=Cookd dffits=dffit;
+62         run;
+63         /****** Regression model for Log_pct_over on Log_population****/
+64         proc univariate data=calif_subset normal plot;
+NOTE: The data set WORK.OUTPUT_L has 30 observations and 7 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+65         	var Log_pct_over Log_population ;
+66         run;
+NOTE: There were 30 observations read from the data set WORK.CALIF_SUBSET.
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.11 seconds
+      
+
+67         proc reg data=calif_subset;
+68         	title "Regression of Log_pct_over on Log_population";
+69         	model Log_pct_over=Log_population / r;
+70         	output out=output_l h=lev cookd=Cookd dffits=dffit;
+71         run;
+72         quit;
+NOTE: The data set WORK.OUTPUT_L has 30 observations and 7 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

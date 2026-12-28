@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_midterm_q1_baseball_reg_score",
+  "source_file": "Midterm/Question_1.sas",
+  "notes": "Sample data replaced with a small mock datalines step in place of the local libname and PROC COPY; ODS PDF lines removed; analysis statements as written; only the fragment of the script that runs on its own is included (the first PROC REG with its OUTPUT statement is left out). baseball: 25 mock rows",
+  "source_blob_sha": "9ab7e10c5742e16f90c55cd05fe64f2fe54d531f",
+  "source_commit": "f647037459871c1e54a681ae196cfa12c958947c"
+}

@@ -1,0 +1,72 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data baseball;
+5            input firstname $ homeruns doubles strikeouts at_bats;
+6          datalines;
+32         ;
+33         run;
+
+NOTE: The data set WORK.BASEBALL has 25 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34
+35         data baseball2 alfonso;
+36         set baseball;
+37         if firstname='Alfonso' then output alfonso;
+38         else output baseball2;
+39         run;
+
+NOTE: There were 25 observations read from the data set WORK.BASEBALL.
+NOTE: The data set WORK.BASEBALL2 has 23 observations and 5 variables.
+NOTE: The data set WORK.ALFONSO has 2 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+40
+41         proc reg data=baseball2 outest=RegOut;
+42            model homeruns=doubles strikeouts at_bats;
+43         run;
+44
+45         proc score data=alfonso score=RegOut out=RScoreP type=parms;
+NOTE: The data set WORK.REGOUT has 1 observations and 9 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+46            var homeruns doubles strikeouts at_bats ;
+47         run;
+NOTE: The data set WORK.RSCOREP has 2 observations and 6 variables.
+NOTE: PROCEDURE SCORE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+48
+49         proc score data=alfonso score=RegOut out=NewPred type=parms
+50                    nostd predict;
+51            var homeruns doubles strikeouts at_bats;
+52         run;
+NOTE: The data set WORK.NEWPRED has 2 observations and 6 variables.
+NOTE: PROCEDURE SCORE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+53
+54         proc print data=NewPred;
+55         run;
+
+NOTE: There were 2 observations read from the data set WORK.NEWPRED.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
