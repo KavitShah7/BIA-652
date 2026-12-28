@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T06:51:51.790849Z",
+  "_captured_run_id": "r_6bfc04dbe8034776be9aaff67a06d1bb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "The data set WORK.BASEBALL2 has 23 observations",
+    "The data set WORK.ALFONSO has 2 observations",
+    "PROCEDURE SCORE used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

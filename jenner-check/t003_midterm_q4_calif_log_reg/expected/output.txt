@@ -1,0 +1,821 @@
+                                                   The Jenner System               06:50 Monday, December 28, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  pct_over
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               9.08233333    Sum Observations        272.47
+                            Std Deviation      5.16326727    Variance            26.6593289
+                            Skewness           0.50246806    Kurtosis            -1.0733774
+                            Uncorrected SS      3247.7839    Corrected SS        773.120537
+                            Coeff Variation     56.849568    Std Error Mean      0.94267932
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     9.082333     Std Deviation            5.16327
+                                 Median   8.540000     Variance                26.65933
+                                 Mode      .           Range                   15.82000
+                                                       Interquartile Range      8.99000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.634595    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    -----p Value------
+
+                              Shapiro-Wilk          W     0.903769    Pr < W       0.0104
+                              Kolmogorov-Smirnov    D     0.130593    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.133941    Pr > W-Sq    0.0384
+                              Anderson-Darling      A-Sq  0.945525    Pr > A-Sq    0.0159
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        18.170
+                                                 99%             18.170
+                                                 95%             17.530
+                                                 90%             17.115
+                                                 75% Q3          13.660
+                                                 50% Median       8.540
+                                                 25% Q1           4.670
+                                                 10%              3.185
+                                                 5%               2.540
+                                                 1%               2.350
+                                                 0% Min           2.350
+
+
+                                                  Extreme Observations
+ 
+                                         ----Lowest----        ----Highest----
+ 
+                                         Value      Obs         Value      Obs
+
+                                          2.35       25         16.85       15
+                                          2.54       24         17.07       27
+                                          2.86       18         17.16       10
+                                          3.51       21         17.53       30
+                                          3.55       29         18.17       16
+
+
+
+                                                   The Jenner System               06:50 Monday, December 28, 2026     2
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  population
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               419142.033    Sum Observations      12574261
+                            Std Deviation      251586.124    Variance            6.32956E10
+                            Skewness           0.02439521    Kurtosis            -1.3942101
+                            Uncorrected SS     7.10597E12    Corrected SS        1.83557E12
+                            Coeff Variation     60.024074    Std Error Mean      45933.1318
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     419142.0     Std Deviation             251586
+                                 Median   380997.5     Variance               6.3296E10
+                                 Mode           .      Range                     815377
+                                                       Interquartile Range       460890
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.125048    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    -----p Value------
+
+                              Shapiro-Wilk          W     0.932258    Pr < W       0.0564
+                              Kolmogorov-Smirnov    D     0.133475    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.114846    Pr > W-Sq    0.0710
+                              Anderson-Darling      A-Sq  0.709225    Pr > A-Sq    0.0596
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        845509
+                                                 99%             845509
+                                                 95%             768484
+                                                 90%             722737
+                                                 75% Q3          664059
+                                                 50% Median      380998
+                                                 25% Q1          203169
+                                                 10%              88681
+                                                 5%               38019
+                                                 1%               30132
+                                                 0% Min           30132
+
+
+                                                  Extreme Observations
+ 
+                                        -----Lowest-----        -----Highest----
+ 
+                                          Value      Obs          Value      Obs
+
+                                          30132       20         717244        9
+                                          38019       21         719085       18
+                                          63973       23         726389       28
+                                         113389        1         768484       13
+                                         125941        4         845509        7
+
+
+                                          Regression of pct_over on population     06:50 Monday, December 28, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: pct_over                                              
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                  Analysis of Variance                       
+
+                                                       Sum of      Mean
+                           Source                 DF    Squares    Square   F Value    Pr > F
+                           ---------------  --------  ---------  --------  --------  --------
+                           Model                   1    0.78264   0.78264      0.03    0.8674
+                           Error                  28  772.33790  27.58350                    
+                           Corrected Total        29  773.12054                              
+
+                               Root MSE             5.25200    R-Square            0.0010
+                               Dependent Mean       9.08233    Adj R-Sq           -0.0347
+                               Coeff Var           57.82654
+
+                                                  Parameter Estimates                       
+
+                                                   Parameter    Standard                    
+                           Variable          DF     Estimate       Error   t Value  Pr > |t|
+                           ----------  --------  -----------  ----------  --------  --------
+                           Intercept          1      8.80865     1.88664      4.67    <.0001
+                           population         1  6.529717E-7  0.00000388      0.17    0.8674
+
+                                          Regression of pct_over on population     06:50 Monday, December 28, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: pct_over                                              
+
+                                                   Output Statistics                                           
+
+                                      Std                                                                      
+                                    Error                                                                      
+              Dependent Predicted    Mean          Std Error  Student                   Hat Diag    Cov        
+          Obs  Variable     Value Predict Residual  Residual Residual Cook's D RStudent        H  Ratio  DFFITS
+         ---- --------- --------- ------- -------- --------- -------- -------- -------- -------- ------ -------
+            1       8.6    8.8827  1.5246  -0.3327     5.026   -0.066    0.000  -0.0650   0.0843 1.1740 -0.0197
+            2      16.6    9.2589  1.4208   7.3211     5.056    1.448    0.083   1.4783   0.0732 0.9931  0.4154
+            3      11.4    8.9413  1.2729   2.4187     5.095    0.475    0.007   0.4680   0.0587 1.1243  0.1169
+            4       4.9    8.8909  1.4870  -4.0409     5.037   -0.802    0.028  -0.7970   0.0802 1.1160 -0.2353
+            5      14.6    8.9926  1.0969   5.6074     5.136    1.092    0.027   1.0956   0.0436 1.0308  0.2340
+            6       9.4    9.0528  0.9748   0.3672     5.161    0.071    0.000   0.0699   0.0344 1.1134  0.0132
+            7       5.2    9.3607  1.9108  -4.2107     4.892   -0.861    0.057  -0.8566   0.1324 1.1748 -0.3346
+            8       4.7    8.8986  1.4524  -4.2286     5.047   -0.838    0.029  -0.8332   0.0765 1.1068 -0.2398
+            9       5.4    9.2770  1.5016  -3.9070     5.033   -0.776    0.027  -0.7707   0.0817 1.1213 -0.2299
+           10      17.2    8.9570  1.2135   8.2030     5.110    1.605    0.073   1.6544   0.0534 0.9366  0.3929
+           11       7.3    8.9384  1.2843  -1.6684     5.093   -0.328    0.003  -0.3223   0.0598 1.1351 -0.0813
+           12      10.0    9.0719  0.9609   0.8881     5.163    0.172    0.001   0.1690   0.0335 1.1103  0.0314
+           13       8.7    9.3104  1.6593  -0.6304     4.983   -0.127    0.001  -0.1243   0.0998 1.1933 -0.0414
+           14       6.3    9.0620  0.9664  -2.7420     5.162   -0.531    0.005  -0.5242   0.0339 1.0908 -0.0981
+           15      16.9    9.2040  1.2003   7.6460     5.113    1.495    0.062   1.5309   0.0522 0.9607  0.3594
+           16      18.2    9.0265  1.0146   9.1435     5.153    1.774    0.061   1.8495   0.0373 0.8800  0.3642
+           17      13.7    9.2423  1.3494   4.4177     5.076    0.870    0.027   0.8665   0.0660 1.0900  0.2304
+           18       2.9    9.2782  1.5071  -6.4182     5.031   -1.276    0.073  -1.2908   0.0823 1.0397 -0.3867
+           19      10.0    9.1847  1.1354   0.8253     5.128    0.161    0.001   0.1581   0.0467 1.1261  0.0350
+           20       7.2    8.8283  1.7870  -1.5883     4.939   -0.322    0.007  -0.3164   0.1158 1.2073 -0.1145
+           21       3.5    8.8335  1.7613  -5.3235     4.948   -1.076    0.073  -1.0791   0.1125 1.1136 -0.3841
+           22       4.7    9.0153  1.0383  -4.3553     5.148   -0.846    0.015  -0.8415   0.0391 1.0627 -0.1697
+           23       9.9    8.8504  1.6778   1.0496     4.977    0.211    0.003   0.2073   0.1021 1.1939  0.0699
+           24       2.5    9.2314  1.3047  -6.6914     5.087   -1.315    0.057  -1.3334   0.0617 1.0089 -0.3420
+           25       2.4    8.9499  1.2400  -6.5999     5.104   -1.293    0.049  -1.3096   0.0557 1.0069 -0.3182
+           26       4.1    9.1446  1.0277  -5.0446     5.150   -0.979    0.019  -0.9787   0.0383 1.0430 -0.1953
+           27      17.1    9.0432  0.9866   8.0268     5.159    1.556    0.044   1.5987   0.0353 0.9303  0.3057
+           28       8.5    9.2830  1.5291  -0.7530     5.024   -0.150    0.001  -0.1472   0.0848 1.1732 -0.0448
+           29       3.6    9.2619  1.4336  -5.7119     5.053   -1.130    0.051  -1.1364   0.0745 1.0584 -0.3224
+           30      17.5    9.1976  1.1780   8.3324     5.118    1.628    0.070   1.6802   0.0503 0.9282  0.3867
+
+
+                                          Regression of pct_over on population     06:50 Monday, December 28, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: pct_over                                              
+
+                                                   Output Statistics     
+
+                                                    -------DFBETAS-------
+                                                Obs  Intercept population
+                                               ---- ---------- ----------
+                                                  1    -0.0195     0.0153
+                                                  2    -0.1215     0.3065
+                                                  3     0.1110    -0.0769
+                                                  4    -0.2320     0.1798
+                                                  5     0.2018    -0.1136
+                                                  6     0.0086    -0.0024
+                                                  7     0.1639    -0.2894
+                                                  8    -0.2356     0.1801
+                                                  9     0.0778    -0.1770
+                                                 10     0.3652    -0.2408
+                                                 11    -0.0774     0.0541
+                                                 12     0.0177    -0.0020
+                                                 13     0.0169    -0.0338
+                                                 14    -0.0600     0.0122
+                                                 15    -0.0403     0.2162
+                                                 16     0.2774    -0.1190
+                                                 17    -0.0564     0.1621
+                                                 18     0.1319    -0.2983
+                                                 19    -0.0011     0.0187
+                                                 20    -0.1144     0.0966
+                                                 21    -0.3838     0.3222
+                                                 22    -0.1357     0.0651
+                                                 23     0.0697    -0.0573
+                                                 24     0.0720    -0.2319
+                                                 25    -0.2988     0.2018
+                                                 26    -0.0321    -0.0703
+                                                 27     0.2130    -0.0719
+                                                 28     0.0158    -0.0349
+                                                 29     0.0968    -0.2397
+                                                 30    -0.0335     0.2246
+
+                                        
+                                        Sum of Residuals                       0
+                                        Sum of Squared Residuals       772.33790
+                                        Predicted Residual SS (PRESS)  873.85328
+
+
+
+                                          Regression of pct_over on population     06:50 Monday, December 28, 2026     6
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  pct_over
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               9.08233333    Sum Observations        272.47
+                            Std Deviation      5.16326727    Variance            26.6593289
+                            Skewness           0.50246806    Kurtosis            -1.0733774
+                            Uncorrected SS      3247.7839    Corrected SS        773.120537
+                            Coeff Variation     56.849568    Std Error Mean      0.94267932
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     9.082333     Std Deviation            5.16327
+                                 Median   8.540000     Variance                26.65933
+                                 Mode      .           Range                   15.82000
+                                                       Interquartile Range      8.99000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.634595    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    -----p Value------
+
+                              Shapiro-Wilk          W     0.903769    Pr < W       0.0104
+                              Kolmogorov-Smirnov    D     0.130593    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.133941    Pr > W-Sq    0.0384
+                              Anderson-Darling      A-Sq  0.945525    Pr > A-Sq    0.0159
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max        18.170
+                                                 99%             18.170
+                                                 95%             17.530
+                                                 90%             17.115
+                                                 75% Q3          13.660
+                                                 50% Median       8.540
+                                                 25% Q1           4.670
+                                                 10%              3.185
+                                                 5%               2.540
+                                                 1%               2.350
+                                                 0% Min           2.350
+
+
+                                                  Extreme Observations
+ 
+                                         ----Lowest----        ----Highest----
+ 
+                                         Value      Obs         Value      Obs
+
+                                          2.35       25         16.85       15
+                                          2.54       24         17.07       27
+                                          2.86       18         17.16       10
+                                          3.51       21         17.53       30
+                                          3.55       29         18.17       16
+
+
+
+                                          Regression of pct_over on population     06:50 Monday, December 28, 2026     7
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Log_population
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               12.6627662    Sum Observations    379.882987
+                            Std Deviation      0.89992345    Variance            0.80986222
+                            Skewness           -1.1778516    Kurtosis            0.81979028
+                            Uncorrected SS     4833.85546    Corrected SS        23.4860043
+                            Coeff Variation    7.10684723    Std Error Mean      0.16430279
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     12.66277     Std Deviation            0.89992
+                                 Median   12.85038     Variance                 0.80986
+                                 Mode       .          Range                    3.33435
+                                                       Interquartile Range      1.18433
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   77.0697    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    -----p Value------
+
+                              Shapiro-Wilk          W     0.870899    Pr < W       0.0018
+                              Kolmogorov-Smirnov    D     0.147896    Pr > D       0.0918
+                              Cramer-von Mises      W-Sq  0.186048    Pr > W-Sq    0.0077
+                              Anderson-Darling      A-Sq  1.225597    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       13.6477
+                                                 99%            13.6477
+                                                 95%            13.5522
+                                                 90%            13.4908
+                                                 75% Q3         13.4061
+                                                 50% Median     12.8504
+                                                 25% Q1         12.2218
+                                                 10%            11.3524
+                                                 5%             10.5458
+                                                 1%             10.3133
+                                                 0% Min         10.3133
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        10.3133       20         13.4832        9
+                                        10.5458       21         13.4857       18
+                                        11.0662       23         13.4958       28
+                                        11.6386        1         13.5522       13
+                                        11.7436        4         13.6477        7
+
+
+                                         Regression of pct_over Log_population     06:50 Monday, December 28, 2026     8
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: pct_over                                              
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                  Analysis of Variance                       
+
+                                                       Sum of      Mean
+                           Source                 DF    Squares    Square   F Value    Pr > F
+                           ---------------  --------  ---------  --------  --------  --------
+                           Model                   1   15.57262  15.57262      0.58    0.4544
+                           Error                  28  757.54792  27.05528                    
+                           Corrected Total        29  773.12054                              
+
+                               Root MSE             5.20147    R-Square            0.0201
+                               Dependent Mean       9.08233    Adj R-Sq           -0.0149
+                               Coeff Var           57.27019
+
+                                                  Parameter Estimates                       
+
+                                                     Parameter  Standard                    
+                           Variable              DF   Estimate     Error   t Value  Pr > |t|
+                           --------------  --------  ---------  --------  --------  --------
+                           Intercept              1   -1.22876  13.62410     -0.09    0.9288
+                           Log_population         1    0.81428   1.07330      0.76    0.4544
+
+                                         Regression of pct_over Log_population     06:50 Monday, December 28, 2026     9
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: pct_over                                              
+
+                                                   Output Statistics                                           
+
+                                      Std                                                                      
+                                    Error                                                                      
+              Dependent Predicted    Mean          Std Error  Student                   Hat Diag    Cov        
+          Obs  Variable     Value Predict Residual  Residual Residual Cook's D RStudent        H  Ratio  DFFITS
+         ---- --------- --------- ------- -------- --------- -------- -------- -------- -------- ------ -------
+            1       8.6    8.2484  1.4527   0.3016     4.995    0.060    0.000   0.0593   0.0780 1.1661  0.0173
+            2      16.6    9.7184  1.2668   6.8616     5.045    1.360    0.058   1.3820   0.0593 0.9972  0.3470
+            3      11.4    8.7233  1.0611   2.6367     5.092    0.518    0.006   0.5109   0.0416 1.1008  0.1065
+            4       4.9    8.3338  1.3694  -3.4838     5.018   -0.694    0.018  -0.6877   0.0693 1.1161 -0.1877
+            5      14.6    8.9895  0.9575   5.6105     5.113    1.097    0.021   1.1016   0.0339 1.0195  0.2063
+            6       9.4    9.2200  0.9668   0.2000     5.111    0.039    0.000   0.0384   0.0346 1.1138  0.0073
+            7       5.2    9.8843  1.4210  -4.7343     5.004   -0.946    0.036  -0.9444   0.0746 1.0891 -0.2682
+            8       4.7    8.4067  1.3019  -3.7367     5.036   -0.742    0.018  -0.7359   0.0626 1.1026 -0.1902
+            9       5.4    9.7504  1.2951  -4.3804     5.038   -0.870    0.025  -0.8656   0.0620 1.0854 -0.2225
+           10      17.2    8.8145  1.0131   8.3455     5.102    1.636    0.053   1.6890   0.0379 0.9144  0.3354
+           11       7.3    8.7053  1.0719  -1.4353     5.090   -0.282    0.002  -0.2773   0.0425 1.1168 -0.0584
+           12      10.0    9.2813  0.9852   0.6787     5.107    0.133    0.000   0.1305   0.0359 1.1141  0.0252
+           13       8.7    9.8066  1.3465  -1.1266     5.024   -0.224    0.002  -0.2204   0.0670 1.1486 -0.0591
+           14       6.3    9.2502  0.9751  -2.9302     5.109   -0.574    0.006  -0.5665   0.0351 1.0886 -0.1081
+           15      16.9    9.6123  1.1789   7.2377     5.066    1.429    0.055   1.4570   0.0514 0.9744  0.3391
+           16      18.2    9.1270  0.9515   9.0430     5.114    1.768    0.054   1.8424   0.0335 0.8780  0.3428
+           17      13.7    9.6876  1.2403   3.9724     5.051    0.786    0.019   0.7809   0.0569 1.0905  0.1917
+           18       2.9    9.7525  1.2969  -6.8925     5.037   -1.368    0.062  -1.3910   0.0622 0.9985 -0.3581
+           19      10.0    9.5718  1.1480   0.4382     5.073    0.086    0.000   0.0848   0.0487 1.1299  0.0192
+           20       7.2    7.1692  2.6945   0.0708     4.449    0.016    0.000   0.0156   0.2684 1.4699  0.0095
+           21       3.5    7.3586  2.4626  -3.8486     4.582   -0.840    0.102  -0.8355   0.2241 1.3172 -0.4491
+           22       4.7    9.0840  0.9497  -4.4240     5.114   -0.865    0.013  -0.8611   0.0333 1.0539 -0.1599
+           23       9.9    7.7823  1.9591   2.1177     4.818    0.440    0.016   0.4331   0.1419 1.2360  0.1761
+           24       2.5    9.6669  1.2229  -7.1269     5.056   -1.410    0.058  -1.4362   0.0553 0.9825 -0.3474
+           25       2.4    8.7743  1.0328  -6.4243     5.098   -1.260    0.033  -1.2741   0.0394 0.9962 -0.2581
+           26       4.1    9.4799  1.0847  -5.3799     5.087   -1.058    0.025  -1.0599   0.0435 1.0363 -0.2260
+           27      17.1    9.1875  0.9597   7.8825     5.112    1.542    0.042   1.5828   0.0340 0.9323  0.2971
+           28       8.5    9.7607  1.3043  -1.2307     5.035   -0.244    0.002  -0.2403   0.0629 1.1427 -0.0622
+           29       3.6    9.7236  1.2714  -6.1736     5.044   -1.224    0.048  -1.2355   0.0597 1.0246 -0.3114
+           30      17.5    9.5991  1.1687   7.9309     5.068    1.565    0.065   1.6085   0.0505 0.9432  0.3709
+
+
+                                         Regression of pct_over Log_population     06:50 Monday, December 28, 2026    10
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: pct_over                                              
+
+                                                   Output Statistics      
+
+                                                  ---------DFBETAS--------
+                                              Obs Intercept Log_population
+                                             ---- --------- --------------
+                                                1    0.0138        -0.0131
+                                                2   -0.2110         0.2297
+                                                3    0.0540        -0.0475
+                                                4   -0.1440         0.1352
+                                                5    0.0406        -0.0264
+                                                6   -0.0009         0.0014
+                                                7    0.1865        -0.1995
+                                                8   -0.1395         0.1301
+                                                9    0.1396        -0.1513
+                                               10    0.1385        -0.1169
+                                               11   -0.0306         0.0271
+                                               12   -0.0050         0.0067
+                                               13    0.0389        -0.0419
+                                               14    0.0171        -0.0245
+                                               15   -0.1814         0.2009
+                                               16    0.0027         0.0212
+                                               17   -0.1128         0.1233
+                                               18    0.2250        -0.2439
+                                               19   -0.0097         0.0108
+                                               20    0.0091        -0.0089
+                                               21   -0.4254         0.4143
+                                               22   -0.0108        -0.0004
+                                               23    0.1596        -0.1540
+                                               24    0.1996        -0.2189
+                                               25   -0.1178         0.1015
+                                               26    0.0951        -0.1092
+                                               27   -0.0223         0.0429
+                                               28    0.0394        -0.0427
+                                               29    0.1903        -0.2071
+                                               30   -0.1946         0.2162
+
+                                        
+                                        Sum of Residuals                       0
+                                        Sum of Squared Residuals       757.54792
+                                        Predicted Residual SS (PRESS)  845.03805
+
+
+
+                                         Regression of pct_over Log_population     06:50 Monday, December 28, 2026    11
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  Log_pct_over
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               2.03156096    Sum Observations    60.9468287
+                            Std Deviation      0.62531307    Variance            0.39101643
+                            Skewness           -0.2471966    Kurtosis             -1.019233
+                            Uncorrected SS     135.156674    Corrected SS        11.3394766
+                            Coeff Variation    30.7799314    Std Error Mean      0.11416602
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     2.031561     Std Deviation            0.62531
+                                 Median   2.144760     Variance                 0.39102
+                                 Mode      .           Range                    2.04536
+                                                       Interquartile Range      1.07331
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  17.79479    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    -----p Value------
+
+                              Shapiro-Wilk          W      0.94354    Pr < W       0.1133
+                              Kolmogorov-Smirnov    D     0.104426    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.060722    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.457316    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                Level          Quantile
+
+                                                100% Max       2.899772
+                                                99%            2.899772
+                                                95%            2.863914
+                                                90%            2.839952
+                                                75% Q3         2.614472
+                                                50% Median     2.144760
+                                                25% Q1         1.541159
+                                                10%            1.153219
+                                                5%             0.932164
+                                                1%             0.854415
+                                                0% Min         0.854415
+
+
+                                                  Extreme Observations
+ 
+                                      ------Lowest------        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                       0.854415       25         2.82435       15
+                                       0.932164       24         2.83732       27
+                                       1.050822       18         2.84258       10
+                                       1.255616       21         2.86391       30
+                                       1.266948       29         2.89977       16
+
+
+
+                                         Regression of pct_over Log_population     06:50 Monday, December 28, 2026    12
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  Log_population
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               12.6627662    Sum Observations    379.882987
+                            Std Deviation      0.89992345    Variance            0.80986222
+                            Skewness           -1.1778516    Kurtosis            0.81979028
+                            Uncorrected SS     4833.85546    Corrected SS        23.4860043
+                            Coeff Variation    7.10684723    Std Error Mean      0.16430279
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     12.66277     Std Deviation            0.89992
+                                 Median   12.85038     Variance                 0.80986
+                                 Mode       .          Range                    3.33435
+                                                       Interquartile Range      1.18433
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   77.0697    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    -----p Value------
+
+                              Shapiro-Wilk          W     0.870899    Pr < W       0.0018
+                              Kolmogorov-Smirnov    D     0.147896    Pr > D       0.0918
+                              Cramer-von Mises      W-Sq  0.186048    Pr > W-Sq    0.0077
+                              Anderson-Darling      A-Sq  1.225597    Pr > A-Sq   <0.0050
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max       13.6477
+                                                 99%            13.6477
+                                                 95%            13.5522
+                                                 90%            13.4908
+                                                 75% Q3         13.4061
+                                                 50% Median     12.8504
+                                                 25% Q1         12.2218
+                                                 10%            11.3524
+                                                 5%             10.5458
+                                                 1%             10.3133
+                                                 0% Min         10.3133
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest-----
+ 
+                                          Value      Obs           Value      Obs
+
+                                        10.3133       20         13.4832        9
+                                        10.5458       21         13.4857       18
+                                        11.0662       23         13.4958       28
+                                        11.6386        1         13.5522       13
+                                        11.7436        4         13.6477        7
+
+
+                                      Regression of Log_pct_over on Log_population                                    13
+                                                                                   06:50 Monday, December 28, 2026
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: Log_pct_over                                            
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   0.09551   0.09551      0.24    0.6296
+                           Error                  28  11.24396   0.40157                    
+                           Corrected Total        29  11.33948                              
+
+                               Root MSE             0.63370    R-Square            0.0084
+                               Dependent Mean       2.03156    Adj R-Sq           -0.0270
+                               Coeff Var           31.19255
+
+                                                  Parameter Estimates                       
+
+                                                     Parameter  Standard                    
+                           Variable              DF   Estimate     Error   t Value  Pr > |t|
+                           --------------  --------  ---------  --------  --------  --------
+                           Intercept              1    1.22404   1.65983      0.74    0.4670
+                           Log_population         1    0.06377   0.13076      0.49    0.6296
+
+                                      Regression of Log_pct_over on Log_population                                    14
+                                                                                   06:50 Monday, December 28, 2026
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: Log_pct_over                                            
+
+                                                   Output Statistics                                           
+
+                                      Std                                                                      
+                                    Error                                                                      
+              Dependent Predicted    Mean          Std Error  Student                   Hat Diag    Cov        
+          Obs  Variable     Value Predict Residual  Residual Residual Cook's D RStudent        H  Ratio  DFFITS
+         ---- --------- --------- ------- -------- --------- -------- -------- -------- -------- ------ -------
+            1      2.15    1.9662  0.1770   0.1797     0.608    0.295    0.004   0.2904   0.0780 1.1592  0.0845
+            2      2.81    2.0814  0.1543   0.7268     0.615    1.183    0.044   1.1914   0.0593 1.0319  0.2992
+            3      2.43    2.0034  0.1293   0.4267     0.620    0.688    0.010   0.6811   0.0416 1.0845  0.1419
+            4      1.58    1.9729  0.1668  -0.3940     0.611   -0.644    0.015  -0.6376   0.0693 1.1215 -0.1740
+            5      2.68    2.0243  0.1167   0.6567     0.623    1.054    0.019   1.0566   0.0339 1.0265  0.1979
+            6      2.24    2.0423  0.1178   0.2005     0.623    0.322    0.002   0.3168   0.0346 1.1057  0.0599
+            7      1.64    2.0944  0.1731  -0.4554     0.610   -0.747    0.023  -0.7410   0.0746 1.1163 -0.2104
+            8      1.54    1.9786  0.1586  -0.4375     0.614   -0.713    0.017  -0.7067   0.0626 1.1060 -0.1827
+            9      1.68    2.0839  0.1578  -0.4031     0.614   -0.657    0.014  -0.6499   0.0620 1.1115 -0.1671
+           10      2.84    2.0106  0.1234   0.8320     0.622    1.339    0.035   1.3586   0.0379 0.9794  0.2698
+           11      1.98    2.0020  0.1306  -0.0183     0.620   -0.029    0.000  -0.0289   0.0425 1.1231 -0.0061
+           12      2.30    2.0471  0.1200   0.2514     0.622    0.404    0.003   0.3980   0.0359 1.1025  0.0768
+           13      2.16    2.0883  0.1640   0.0727     0.612    0.119    0.001   0.1167   0.0670 1.1515  0.0313
+           14      1.84    2.0447  0.1188  -0.2010     0.622   -0.323    0.002  -0.3177   0.0351 1.1063 -0.0606
+           15      2.82    2.0731  0.1436   0.7513     0.617    1.217    0.040   1.2282   0.0514 1.0169  0.2858
+           16      2.90    2.0351  0.1159   0.8647     0.623    1.388    0.033   1.4124   0.0335 0.9648  0.2628
+           17      2.61    2.0790  0.1511   0.5355     0.615    0.870    0.023   0.8663   0.0569 1.0794  0.2127
+           18      1.05    2.0840  0.1580  -1.0332     0.614   -1.684    0.094  -1.7439   0.0622 0.9263 -0.4490
+           19      2.30    2.0699  0.1399   0.2337     0.618    0.378    0.004   0.3722   0.0487 1.1190  0.0842
+           20      1.98    1.8817  0.3283   0.0979     0.542    0.181    0.006   0.1774   0.2684 1.4665  0.1075
+           21      1.26    1.8966  0.3000  -0.6409     0.558   -1.148    0.190  -1.1551   0.2241 1.2587 -0.6209
+           22      1.54    2.0317  0.1157  -0.4927     0.623   -0.791    0.011  -0.7853   0.0333 1.0634 -0.1458
+           23      2.29    1.9297  0.2387   0.3628     0.587    0.618    0.032   0.6111   0.1419 1.2193  0.2484
+           24      0.93    2.0773  0.1490  -1.1452     0.616   -1.859    0.101  -1.9501   0.0553 0.8746 -0.4717
+           25      0.85    2.0074  0.1258  -1.1530     0.621   -1.856    0.071  -1.9468   0.0394 0.8609 -0.3944
+           26      1.41    2.0627  0.1321  -0.6517     0.620   -1.052    0.025  -1.0536   0.0435 1.0373 -0.2246
+           27      2.84    2.0398  0.1169   0.7975     0.623    1.281    0.029   1.2960   0.0340 0.9868  0.2433
+           28      2.14    2.0847  0.1589   0.0589     0.613    0.096    0.000   0.0943   0.0629 1.1469  0.0244
+           29      1.27    2.0818  0.1549  -0.8148     0.614   -1.326    0.056  -1.3451   0.0597 1.0046 -0.3391
+           30      2.86    2.0720  0.1424   0.7919     0.617    1.282    0.044   1.2980   0.0505 1.0035  0.2993
+
+
+                                      Regression of Log_pct_over on Log_population                                    15
+                                                                                   06:50 Monday, December 28, 2026
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: Log_pct_over                                            
+
+                                                   Output Statistics      
+
+                                                  ---------DFBETAS--------
+                                              Obs Intercept Log_population
+                                             ---- --------- --------------
+                                                1    0.0676        -0.0639
+                                                2   -0.1819         0.1980
+                                                3    0.0720        -0.0633
+                                                4   -0.1335         0.1253
+                                                5    0.0389        -0.0253
+                                                6   -0.0071         0.0112
+                                                7    0.1464        -0.1565
+                                                8   -0.1339         0.1250
+                                                9    0.1048        -0.1136
+                                               10    0.1114        -0.0940
+                                               11   -0.0032         0.0028
+                                               12   -0.0152         0.0204
+                                               13   -0.0206         0.0222
+                                               14    0.0096        -0.0138
+                                               15   -0.1529         0.1694
+                                               16    0.0021         0.0163
+                                               17   -0.1251         0.1368
+                                               18    0.2821        -0.3058
+                                               19   -0.0424         0.0473
+                                               20    0.1030        -0.1006
+                                               21   -0.5881         0.5728
+                                               22   -0.0098        -0.0003
+                                               23    0.2252        -0.2173
+                                               24    0.2710        -0.2972
+                                               25   -0.1799         0.1550
+                                               26    0.0946        -0.1085
+                                               27   -0.0183         0.0351
+                                               28   -0.0155         0.0167
+                                               29    0.2072        -0.2254
+                                               30   -0.1571         0.1744
+
+                                       
+                                        Sum of Residuals                      0
+                                        Sum of Squared Residuals       11.24396
+                                        Predicted Residual SS (PRESS)  12.69751
+
+

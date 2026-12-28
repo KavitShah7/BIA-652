@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_midterm_q4_calif_log_reg",
+  "source_file": "Midterm/Question_04.sas",
+  "notes": "Sample data replaced with a small mock datalines step in place of the local libname and PROC COPY; ODS PDF lines removed; analysis statements as written. calif: 30 mock rows",
+  "source_blob_sha": "1c1ec5b5be2eb5f26a6d60f03a0003e899a3e606",
+  "source_commit": "f647037459871c1e54a681ae196cfa12c958947c"
+}

@@ -1,0 +1,47 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data admission;
+5            input admit gre gpa rank;
+6          datalines;
+47         ;
+48         run;
+
+NOTE: The data set WORK.ADMISSION has 40 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+49
+50         *  Hierarchical clustering methodology;
+51         proc cluster data = admission outtree = Tree method = AVERAGE;
+52         var gre gpa;
+53         run;
+NOTE: PROC CLUSTER: 2 variables clustered using Average method
+NOTE: The data set WORK.TREE has 79 observations and 12 variables.
+NOTE: PROCEDURE CLUSTER used (Total process time):
+      real time           0.08 seconds
+      cpu time            0.08 seconds
+      
+
+54
+55         proc tree data = Tree noprint ncl=2 out=H_cluster;
+56         run;
+NOTE: PROCEDURE TREE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+57
+58         * k-means  clustering methodology;
+59         proc fastclus data=admission out=k_meanscluster maxclusters=2 ;
+60         var gre gpa;
+61         run;
+NOTE: The data set WORK.K_MEANSCLUSTER has 40 observations and 6 variables.
+NOTE: PROCEDURE FASTCLUS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

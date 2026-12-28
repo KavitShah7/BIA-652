@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T06:51:51.801963Z",
+  "_captured_run_id": "r_807934a74504472c8776d29a81713cf1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "The data set WORK.CALIF_SUBSET has 30 observations and 4 variables",
+    "PROCEDURE UNIVARIATE used",
+    "PROCEDURE REG used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

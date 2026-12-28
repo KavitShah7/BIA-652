@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_final_p4_admission_clusters",
+  "source_file": "Final_Exam/Problem_4.sas",
+  "notes": "Sample data replaced with a small mock datalines step in place of the local libname and PROC COPY; ODS PDF lines removed; analysis statements as written. admission: 40 mock rows",
+  "source_blob_sha": "308132d49d785cf9a46451fa4e20ef2a4ece52bd",
+  "source_commit": "f647037459871c1e54a681ae196cfa12c958947c"
+}

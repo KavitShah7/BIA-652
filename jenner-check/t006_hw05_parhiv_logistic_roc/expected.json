@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T06:51:51.808574Z",
+  "_captured_run_id": "r_05b53e613fc643fba8185b099e874c0e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "PROC LOGISTIC is modeling the probability that hookey=0",
+    "PROC LOGISTIC is modeling the probability that hookey=1",
+    "Convergence criterion (GCONV=1E-8) satisfied"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

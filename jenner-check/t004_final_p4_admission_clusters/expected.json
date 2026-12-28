@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T06:51:51.804878Z",
+  "_captured_run_id": "r_352c8ddfc78b4f6088520ddc32122926",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "PROC CLUSTER: 2 variables clustered using Average method",
+    "PROCEDURE FASTCLUS used",
+    "WORK.K_MEANSCLUSTER has 40 observations"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

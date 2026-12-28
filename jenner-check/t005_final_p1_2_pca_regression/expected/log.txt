@@ -1,0 +1,56 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data pca_data;
+5            input y X1-X6;
+6          datalines;
+37         ;
+38         run;
+
+NOTE: The data set WORK.PCA_DATA has 30 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+39
+40         title 'Principle Component analysis';
+41         proc standard data= pca_data mean=0 std=1 out=pca;
+42         var X1 - X6;
+43         run;
+
+NOTE: There were 30 observations read from the data set WORK.PCA_DATA.
+NOTE: The data set WORK.PCA has 30 observations and 7 variables.
+NOTE: PROCEDURE STANDARD used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+44         proc princomp data= pca out=out_PCA;
+45         var X1 - X6;
+46         run;
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=1.529057  Proportion=0.2548  Cumulative=0.2548
+NOTE:   Prin2: Eigenvalue=1.337192  Proportion=0.2229  Cumulative=0.4777
+NOTE:   Prin3: Eigenvalue=1.079389  Proportion=0.1799  Cumulative=0.6576
+NOTE:   Prin4: Eigenvalue=0.867305  Proportion=0.1446  Cumulative=0.8022
+NOTE:   Prin5: Eigenvalue=0.818369  Proportion=0.1364  Cumulative=0.9386
+NOTE:   Prin6: Eigenvalue=0.368688  Proportion=0.0614  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6
+NOTE:   X1              0.483033    0.279505    0.092037    0.272882   -0.733232    0.260752
+NOTE:   X2              0.489766   -0.476067   -0.351951    0.050453    0.313402    0.555746
+NOTE:   X3              0.167820    0.615025    0.089286   -0.632136    0.246745    0.353736
+NOTE:   X4             -0.228177    0.510460   -0.220001    0.676293    0.353155    0.238484
+NOTE:   X5             -0.039249   -0.178664    0.888750    0.195109    0.201524    0.313023
+NOTE:   X6              0.667113    0.156496    0.146327    0.167193    0.371397   -0.585806
+NOTE: Number of Observations: 30
+NOTE: Analysis based on Correlation Matrix
+NOTE: The data set WORK.OUT_PCA has 30 observations and 13 variables.
+NOTE: PROCEDURE PRINCOMP used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.04 seconds
+      
+
+47

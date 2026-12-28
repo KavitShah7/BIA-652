@@ -1,0 +1,41 @@
+                                                   The Jenner System               06:51 Monday, December 28, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: homeruns                                              
+
+                                         Number of Observations Read        23
+                                         Number of Observations Used        23
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   3   805.31347  268.43782      3.06    0.0531
+                          Error                  19  1665.99088   87.68373                    
+                          Corrected Total        22  2471.30435                               
+
+                               Root MSE             9.36396    R-Square            0.3259
+                               Dependent Mean      29.17391    Adj R-Sq            0.2194
+                               Coeff Var           32.09703
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                             Variable          DF   Estimate     Error   t Value  Pr > |t|
+                             ----------  --------  ---------  --------  --------  --------
+                             Intercept          1    6.13764  12.68055      0.48    0.6339
+                             doubles            1    0.41643   0.42758      0.97    0.3423
+                             strikeouts         1    0.00945   0.08574      0.11    0.9134
+                             at_bats            1    0.02559   0.05169      0.49    0.6263
+
+
+                                                   The Jenner System               06:51 Monday, December 28, 2026     2
+
+                                                                                  at_
+                        Obs    firstname    homeruns    doubles    strikeouts    bats     MODEL1
+
+                         1      Alfonso        22          19           98        373    24.5192
+                         2      Alfonso        36          22          120        414    27.0254
+

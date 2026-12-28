@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_hw05_parhiv_logistic_roc",
+  "source_file": "HW5/HW05.sas",
+  "notes": "Sample data replaced with a small mock datalines step in place of the local libname and PROC COPY; ODS PDF lines removed; analysis statements as written. parhiv: 60 mock rows, 4 columns; the proc freq on hookey is from the same file",
+  "source_blob_sha": "a53b1795c05d87bcaf24e92a9920c441bd3236f3",
+  "source_commit": "f647037459871c1e54a681ae196cfa12c958947c"
+}
